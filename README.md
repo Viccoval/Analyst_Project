@@ -23,5 +23,4 @@
 * 💡 python src/scraper.py - устанавливаем парсинг 
 * 💡 streamlit run src/dashboard.py - запускаем дашборд
 
-Например, 
 ![visualization.png](visualization.png)
